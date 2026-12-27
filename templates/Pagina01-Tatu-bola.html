@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Pagina01-Tatu-bola.css') }}">
+    <link rel="icon" href="{{ url_for('static', filename='imagens/Logo.png') }}" type="image/x-icon">
+    <title>Tatu</title>
+</head>
+<body>
+    <header>
+        <h1>Tatu</h1>
+        <img src="{{ url_for('static', filename='imagens/Tatu.png') }}" alt="Tatu" width="150">
+        <br>
+        <audio controls preload="metadata">
+            <source src="{{ url_for('static', filename='Audio/Tatu Som.mp3') }}" type="audio/mpeg">
+        </audio>
+        <h4>Dasipodídeos conhecido pelo nome Tatu, são pequenos mamíferos do tipo tártaro, pertencentes à família dos Dasipodídeos.</h4>
+    </header>
+    <main>
+        <hr>
+        <h2>Características do Tatu</h2>
+        <ul>
+            <li>Altura: 15 a 30 cm</li>
+         <li>Comprimento: 30 a 50 cm</li>
+            <li>peso: 5 a 15 kg</li>
+            <li>Expectativa de vida: 12 a 15 anos</li>
+            <li>Alimentação: Insetos, larvas, frutas e raízes</li>
+            <li>Reprodução: Fêmeas têm 1 a 2 filhotes por ninhada</li>
+        </ul>
+        <hr>
+        <br><br><br>
+        <h2>Habitat do Tatu:</h2>
+        <ul>
+            <li>Habitat: América do Sul e América Central</li>
+        </ul>
+        <img src="{{ url_for('static', filename='imagens/Habitat Tatu.png') }}" alt="Mapa do Tatu" width="400">
+
+        <h2>Curiosidades sobre o Tatu</h2>
+            <ul>
+            <li>O tatu é um animal noturno, ou seja, ele é mais ativo durante a noite.</li>
+            <li>Ele possui uma carapaça dura que o protege de predadores.</li>
+            <li>O tatu é um excelente escavador e pode cavar túneis longos e complexos.</li>
+            <li>Algumas espécies de tatu podem se enrolar completamente em uma bola para se proteger.</li>
+            <li>O tatu tem uma língua longa e pegajosa que o ajuda a capturar insetos.</li>
+        </ul>
+        <br>
+        <a href="{{ url_for('home') }}" class="botao">Voltar</a>
+        <br><br>
+     <hr>
+    </main>
+    <footer>
+        <p>&copy; 2023 Vida Selvagem. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

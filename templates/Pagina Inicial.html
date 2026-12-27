@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Pagina Inicial.css') }}">
+    <link rel="icon" href="{{ url_for('static', filename='imagens/Logo.png') }}" type="image/x-icon">
+    <title>Vida Selvagem</title>
+</head>
+<body>
+    <header>
+        <h1>Vida Selvagem</h1>
+        <img src="{{ url_for('static', filename='imagens/Vida Selvagem Logo.png') }}" alt="Vida Selvagem" width="100">
+        <h2>Bem-vindo ao site Vida Selvagem!</h2>
+        <p>Descubra informações sobre os animais selvagens mais fascinantes do mundo.</p>
+    </header>
+
+    <main>
+        <hr>
+    <h2>Animais de Hoje</h2>
+        <from>
+            <img src="{{ url_for('static', filename='imagens/Tatu.png') }}" alt="Tatu" width="100">
+            <a href="{{ url_for('tatu_bola') }}" class="botao">Tatu</a>
+
+         <img src="{{ url_for('static', filename='imagens/Arara Azul Grande.png') }}" alt="Arara Azul" width="100">
+            <a href="{{ url_for('arara_azul') }}" class="botao">Arara Azul</a>
+
+            <img src="{{ url_for('static', filename='imagens/Leão.png') }}" alt="Leão" width="100">
+            <a href="{{ url_for('leao') }}" class="botao">Leão</a>
+
+            <br><br><br>
+
+            <img src="{{ url_for('static', filename='imagens/Falcão Peregrino.png') }}" alt="Falcão Peregrino" width="100">
+            <a href="{{ url_for('falcao_peregrino') }}" class="botao">Falcão Peregrino</a>
+
+            <img src="{{ url_for('static', filename='imagens/Agua Viva.png') }}" alt="Agua Viva" width="100">
+            <a href="{{ url_for('agua_viva') }}" class="botao">Agua Viva</a>
+
+            <img src="{{ url_for('static', filename='imagens/orca.png') }}" alt="orca" width="100">
+            <a href="{{ url_for('orca') }}" class="botao">Orca</a>
+        </from>
+    </main>
+    <br> <br>
+    <footer>
+        <hr>
+        <p>&copy; 2023 Vida Selvagem. Todos os direitos reservados.</p>
+        <from>
+            <a href="{{ url_for('sobre_nos') }}" class="botao">Sobre Nós</a>
+            <a href="{{ url_for('suporte') }}" class="botao">Suporte</a>
+        </from>
+    </footer>
+</body>
+</html>

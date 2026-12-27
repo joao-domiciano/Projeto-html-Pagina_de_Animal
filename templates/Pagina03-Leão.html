@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Pagina Inicial.css') }}">
+    <link rel="icon" href="{{ url_for('static', filename='imagens/Logo.png') }}" type="image/x-icon">
+    <title>Leão</title>
+</head>
+<body>
+    <header>
+        <h1>Leão</h1>
+        <img src="{{ url_for('static', filename='imagens/Leão.png') }}" alt="Leão" width="150">
+        <h4>O leão (Panthera leo) é um dos maiores felinos do mundo, conhecido por sua força, coragem e majestade. É um animal social que vive em grupos chamados de alcateias.</h4>
+    </header>
+    <main>
+        <hr>
+        <h2>Características do Leão:</h2>
+        <ul>
+            <li>Altura: 1,2 a 1,5 m</li>
+            <li>Comprimento: 2,5 a 3,0 m</li>
+            <li>Peso: 180 a 250 kg</li>
+            <li>Expectativa de vida: 10 a 14 anos na natureza</li>
+            <li>Alimentação: Carnívoro, caça antílopes, zebus e outros mamíferos</li>
+            <li>Reprodução: Fêmeas têm 1 a 4 filhotes por ninhada</li>
+        </ul>
+
+        <h2>Habitat do Leão:</h2>
+        <ul>
+            <li>Habitat: Savanas, pastagens e áreas abertas da África subsaariana</li>
+        </ul>
+        <img src="{{ url_for('static', filename='imagens/Habitat Leão.png') }}" alt="Mapa do Leão" width="400">
+
+        <h2>Curiosidades sobre o Leão:</h2>
+        <ul>
+            <li>O leão é conhecido como o "rei da selva" devido à sua aparência majestosa e comportamento dominante.</li>
+            <li>Os leões machos possuem uma juba que os protege durante lutas e também serve como um sinal de força para atrair fêmeas.</li>
+            <li>Leões são animais sociais e vivem em grupos chamados de alcateias, compostos por fêmeas, filhotes e alguns machos.</li>
+            <li>O rugido do leão pode ser ouvido a até 8 km de distância, sendo uma forma de comunicação entre os membros da alcateia.</li>
+            <li>Leões são excelentes caçadores e trabalham em equipe para capturar presas maiores do que eles.</li>
+        </ul>
+        <br><br><br>
+        <a href="{{ url_for('home') }}" class="botao">Voltar</a>
+        <br><br><br>
+    </main>
+    <footer>
+        <hr>
+        <p>&copy; 2023 Vida Selvagem. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

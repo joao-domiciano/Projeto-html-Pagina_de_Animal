@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Pagina04-Falcão Peregrino.css') }}">
+    <link rel="icon" href="{{ url_for('static', filename='imagens/Logo.png') }}" type="image/x-icon">
+    <title>Falcão Peregrino</title>
+</head>
+<body>
+    <header>
+        <h1>Falcão Peregrino</h1>
+      <img src="{{ url_for('static', filename='imagens/Falcão Peregrino.png') }}" alt="Falcão Peregrino" width="300">
+       <audio controls preload="metadata">
+            <source src="{{ url_for('static', filename='Audio/Falcão Peregrino Som.mp3') }}" type="audio/mpeg">
+        </audio>
+      <h4>O falcão peregrino é uma ave de rapina conhecida por sua velocidade impressionante e habilidades de caça. É considerado o animal mais rápido do mundo, capaz de atingir velocidades superiores a 300 km/h durante o mergulho para capturar suas presas.</h4>
+      </header>
+    
+<main>
+    <h2>Características do Falcão Peregrino</h2>
+    <ul>
+        <li>Nome científico: Falco peregrinus</li>
+        <li>Habitat: Encontrado em todos os continentes, exceto na Antártida</li>
+        <li>Alimentação: Principalmente aves, mas também pequenos mamíferos e insetos</li>
+        <li>Velocidade: Pode atingir velocidades de até 389 km/h durante o mergulho</li>
+        <li>Reprodução: Faz ninhos em penhascos, edifícios altos e árvores</li>
+    </ul>
+    <h2>Habitat:</h2>
+    <ul>
+    <li>O falcão peregrino é encontrado em uma ampla variedade de habitats, incluindo áreas urbanas, montanhas, desertos e regiões costeiras.Ele prefere locais elevados, como penhascos e arranha-céus.</li>
+    <img src="{{ url_for('static', filename='imagens/Falcão Peregrino Habitat.png') }}" alt="Habitat do Falcão Peregrino" width="300">
+    </ul>
+<h2>Curiosidades</h2>
+    <ul>
+        <li>O falcão peregrino é conhecido por sua incrível visão, que permite localizar presas a grandes distâncias.</li>
+        <li>Durante o voo, o falcão peregrino pode realizar manobras acrobáticas impressionantes.</li>
+        <li>É uma espécie migratória, com algumas populações percorrendo longas distâncias durante o ano.</li>
+    </ul>
+    <br><br>
+     <a href="{{ url_for('home') }}" class="botao">Voltar</a>
+     <br><br>
+
+</main>
+<footer>
+    <hr>
+    <p>&copy; 2023 Vida Selvagem. Todos os direitos reservados.</p>
+    <from>
+        <a href="{{ url_for('sobre_nos') }}" class="botao">Sobre Nós</a>
+        <a href="{{ url_for('suporte') }}" class="botao">Suporte</a>
+    </from>
+</body>
+</html>

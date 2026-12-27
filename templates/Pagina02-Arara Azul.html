@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Pagina02-Arara Azul.css') }}">
+    <title>Arara Azul</title>
+</head>
+<body>
+    <header>
+    <h1>Arara Azul</h1>
+    <img src="{{ url_for('static', filename='imagens/Arara Azul Grande.png') }}" alt="Arara Azul'" width="200">
+     <audio controls preload="metadata">
+            <source src="{{ url_for('static', filename='Audio/Arara Azul Som.mp3') }}" type="audio/mpeg">
+        </audio>
+    <h4>Anodorhynchus hyacinthinus mais conhecido por Arara Azul Grande é uma das aves mais bonitas do mundo, conhecida por sua plumagem vibrante e comportamento social.</h4>
+    </header>
+    <main>
+        <hr>
+        <h2>Características da Arara Azul</h2>
+        <ul>
+            <li>Comprimento: de 90 cm a 1 metro (da cabeça à ponta da cauda)</li>
+            <li>Envergadura: cerca de 1,2 a 1,4 metro</li>
+            <li>Peso: entre 1,2 kg e 1,7 kg</li>
+            <li>Expectativa de vida: 50 anos na natureza (até 70 anos em cativeiro)</li>
+            <li>Alimentação: Sementes duras, castanhas, frutos e cocos de palmeiras (como acuri e bocaiuva)</li>
+            <li>Reprodução: Fêmeas põem de 1 a 3 ovos por ninhada (geralmente apenas 1 filhote sobrevive)</li>
+        </ul>
+        <h2>Habitat da Arara Azul:</h2>
+        <ul>
+            <li>Habitat: América do Sul (principalmente Pantanal, Cerrado e Amazônia no Brasil)</li>
+        </ul>
+        <img src="{{ url_for('static', filename='imagens/Habitat Arara Azul.png') }}" alt="Mapa da Arara Azul" width="400">
+
+        <h2>Curiosidades sobre a Arara Azul</h2>
+        <ul>
+            <li>A arara azul é uma das aves mais bonitas do mundo, conhecida por sua plumagem vibrante e comportamento social.</li>
+            <li>Ela é um animal altamente inteligente e pode ser treinada para realizar truques.</li>
+            <li>A arara azul vive em grupos sociais e é conhecida por seu canto melodioso.</li>
+            <li>A arara azul é uma das aves mais longevas do mundo, podendo viver até 70 anos em cativeiro.</li>
+            <li>A arara azul tem uma língua longa e pegajosa que a ajuda a capturar insetos.</li>
+        </ul>
+        <br><br><br>
+        <a href="{{ url_for('home') }}" class="botao">Voltar</a>
+        <br><br><br>
+    </main>
+    <footer>
+        <hr>
+        <p>&copy; 2023 Vida Selvagem. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
